@@ -1,0 +1,8 @@
+{
+  "name": "Asistenza Pro V2",
+  "description": "Plataforma integral para el control de asistencia, programación de turnos y gestión de novedades para empresas con geolocalización y biometría simulada.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
